@@ -1,4 +1,4 @@
-# Bifrostv - 11月12日20.8M/S|免费Shadowrocket节点/SSR节点/Clash节点/V2ray节点/Singbox节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-11-12 08:23:58
+# Bifrostv - 11月19日21.2M/S|免费V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-11-19 09:12:30
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://bifrostv.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://bifrostv.github.io/uploads/2026/11/0-20261112.yaml
-- https://bifrostv.github.io/uploads/2026/11/1-20261112.yaml
-- https://bifrostv.github.io/uploads/2026/11/2-20261112.yaml
-- https://bifrostv.github.io/uploads/2026/11/3-20261112.yaml
-- https://bifrostv.github.io/uploads/2026/11/4-20261112.yaml
+- https://bifrostv.github.io/uploads/2026/11/0-20261119.yaml
+- https://bifrostv.github.io/uploads/2026/11/1-20261119.yaml
+- https://bifrostv.github.io/uploads/2026/11/2-20261119.yaml
+- https://bifrostv.github.io/uploads/2026/11/3-20261119.yaml
+- https://bifrostv.github.io/uploads/2026/11/4-20261119.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://bifrostv.github.io/uploads/2026/11/0-20261112.txt
-- https://bifrostv.github.io/uploads/2026/11/1-20261112.txt
-- https://bifrostv.github.io/uploads/2026/11/2-20261112.txt
-- https://bifrostv.github.io/uploads/2026/11/3-20261112.txt
-- https://bifrostv.github.io/uploads/2026/11/4-20261112.txt
+- https://bifrostv.github.io/uploads/2026/11/0-20261119.txt
+- https://bifrostv.github.io/uploads/2026/11/1-20261119.txt
+- https://bifrostv.github.io/uploads/2026/11/2-20261119.txt
+- https://bifrostv.github.io/uploads/2026/11/3-20261119.txt
+- https://bifrostv.github.io/uploads/2026/11/4-20261119.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://bifrostv.github.io/uploads/2026/11/20261112.json
+- https://bifrostv.github.io/uploads/2026/11/20261119.json
 
 ## 更多Clash节点订阅 ：
 
